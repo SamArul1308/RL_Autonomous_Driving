@@ -1,4 +1,4 @@
-# Reinforcement Learning Autonomous Driving
+# Reinforcement Learning Autonomous Racing
 Reinforcement Learning Project for making a car drive autonomously in a race track with the help of a game
 
 PPO algorithm is used for this project. 
